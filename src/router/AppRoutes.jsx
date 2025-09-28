@@ -1,6 +1,6 @@
 import About from "../Pages/About";
 import BlogPage from "../Pages/BlogPage";
-import BlogRead from "../pages/BlogRead";
+import BlogRead from "../Pages/BlogRead";
 import Contact from "../pages/Contact";
 import FAQ from "../pages/FAQ";
 import Footer from "../components/layout/Footer";
